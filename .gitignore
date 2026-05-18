@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.local
+.pytest_cache/
+.mypy_cache/
+data/*.db
+data/*.sqlite
+data/generated_*.csv
+!data/.gitkeep
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/node_modules/
+frontend/.env.local
