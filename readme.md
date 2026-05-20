@@ -1,5 +1,10 @@
 <img width="1271" height="699" alt="image" src="https://github.com/user-attachments/assets/e2a27944-9c60-4607-bd20-4c8c0220514c" />
 
+---------------------------------
+
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/ebe9cbc0-5336-46ff-9f0c-115f7058337a" />
+
+
 ## Run Locally
 
 Backend:
